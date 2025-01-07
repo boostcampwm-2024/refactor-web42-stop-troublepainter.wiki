@@ -8,5 +8,8 @@
 
 # 1️⃣주차 계획
 
-- FE: canvas, web socket, CRDT 코드 분석 및 학습
-- BE: 테스트 코드 작성(테스트 커버리지 90% 이상), ncloud 서버 구축
+- FE
+  - canvas, web socket, CRDT 코드 분석 및 학습
+- BE
+  - 테스트 코드 작성(테스트 커버리지 90% 이상)
+  - ncloud 서버 구축
