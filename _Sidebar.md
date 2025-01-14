@@ -8,8 +8,8 @@
 
 <h1>📚 개발 일지</h1>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9D%BD%EA%B8%B0">[BE] 테스트 용도의 Redis Docker 생성 및 통합 테스트 진행</li>
-    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9A%A9%EB%8F%84%EC%9D%98-Redis-Docker-%EC%83%9D%EC%84%B1-%EB%B0%8F-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A7%84%ED%96%89">[BE] 프로젝트 코드 읽기</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9D%BD%EA%B8%B0">[BE] 프로젝트 코드 읽기</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9A%A9%EB%8F%84%EC%9D%98-Redis-Docker-%EC%83%9D%EC%84%B1-%EB%B0%8F-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A7%84%ED%96%89">[BE] 테스트 용도의 Redis Docker 생성 및 통합 테스트 진행</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-%EB%8F%84%EC%BB%A4-%EC%83%9D%EC%84%B1%EB%B6%80%ED%84%B0-%ED%85%8C%EC%8A%A4%ED%8A%B8%EA%B9%8C%EC%A7%80-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%ED%95%98%EB%82%98%EB%A1%9C-%ED%95%B4%EA%B2%B0%ED%95%B4%EB%B3%B4%EA%B8%B0">[BE] 도커 생성부터 테스트까지 스크립트 하나로 해결해보기</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-e2e-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A7%84%ED%96%89">[BE] e2e 테스트 진행</li>
   </ul>
