@@ -1,3 +1,8 @@
+| ⚙️ Web BE |
+| --- |
+| <img src="https://github.com/uuuo3o.png" width="100"/> |
+| [김진](https://github.com/uuuo3o) |
+| **2025.01.06.** 작성 |
 
 > **Note**
 >
