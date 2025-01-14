@@ -2,7 +2,7 @@
 | --- |
 | <img src="https://github.com/uuuo3o.png" width="100"/> |
 | [김진](https://github.com/uuuo3o) |
-| **2025.01.08.** 작성 |
+| **2025.01.14.** 작성 |
 
 ## 📖 e2e 테스트 진행
 
