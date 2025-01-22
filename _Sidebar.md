@@ -19,7 +19,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.06.-%ED%8C%80-%EB%B9%8C%EB%94%A9-%EB%B0%8F-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2025.01.06. 팀 빌딩 및 주간 계획 수립</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.13.-2주차-주간-계획-수립">2025.01.13. 2주차 주간 계획 수립</li>
-    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.20.-3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2025.01.13. 3주차 주간 계획 수립</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.20.-3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2025.01.20. 3주차 주간 계획 수립</li>
   </ul>
 
 <h1>📆 데일리 스크럼</h1>
