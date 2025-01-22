@@ -194,3 +194,9 @@ async leaveRoom(roomId: string, playerId: string) {
     await this.gameRepository.updateRoom(roomId, { hostId });
   }
 ```
+
+### 🔗 참고 사이트
+
+[Redis lists](https://redis.io/docs/latest/develop/data-types/lists/)
+
+[Redis 2 - Redis의 자료구조 및 명령어 [ List편 ]](https://tjdans.tistory.com/16)
