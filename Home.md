@@ -46,9 +46,10 @@
 
 ## ✨개선 사항
 
-### 테스트 코드 바탕으로 리팩토링
+### 1️⃣ 테스트 코드 바탕으로 리팩토링
+unit test를 작성하고, integration, e2e test를 `docker redis`를 이용해 테스트를 진행함 **[v1.0.1](https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/releases/tag/1.0.1)**
 
-unit test를 작성하고, integration, e2e test를 `docker redis`를 이용해 테스트를 진행함
+### 2️⃣
 
 <br/>
 
