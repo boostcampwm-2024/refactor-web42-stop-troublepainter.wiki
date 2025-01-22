@@ -27,6 +27,10 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.08.">2025.01.08.</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.09.">2025.01.09.</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.14.">2025.01.14.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.15.">2025.01.15.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.16.">2025.01.16.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.21.">2025.01.21.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.22.">2025.01.22.</li>
   </ul>
 
 <h1>🧑🏻‍🤝‍🧑🏻 그룹 회고</h1>
