@@ -37,4 +37,5 @@
 <h1>🧑🏻‍🤝‍🧑🏻 그룹 회고</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.10.">2025.01.10.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.17.">2025.01.17.</li>
   </ul>
