@@ -15,6 +15,7 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-Redis-List-%EC%82%BD%EC%9E%85-%EB%B0%A9%EC%8B%9D-%EB%B3%80%EA%B2%BD">[BE] Redis List 삽입 방식 변경</li>
     <li><a href="https://j-i-n.notion.site/shared-worker-a649ecb8731c463fb34e86fce4828821">[FE] Shared Worker 학습</li>
     <li><a href="https://j-i-n.notion.site/shared-worker-Chat-socket-362667f6a4db4474878eb1aa583fc15f">[FE] Shared Worker 적용(Chat Socket)</li>
+    <li><a href="https://j-i-n.notion.site/shared-worker-Game-socket-820734f2d2f743f5a5a45226fb7c6106?pvs=4">[FE] Shared Worker 적용(Game Socket)</li>
   </ul>
 
 <h1>📕 회의록</h1>
