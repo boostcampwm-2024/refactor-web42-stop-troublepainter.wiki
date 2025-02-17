@@ -2,22 +2,7 @@
 
 <br/>
 
-# 방해꾼은 못말려 ✨리팩토링✨
-
-## **✨ 리팩토링 방향**
-
-### 🤖 AI 기능 추가
-
-- 플레이어 봇 추가
-    - 구경꾼 역할은 가능할듯. 그림을 보고 연상되는 단어를 출력하는 형태로
-    - 그림꾼/방해꾼 역할
-        - 그림 그리기를 어떻게 할 지가 애매.
-- 플레이어 봇이 아닌 하나의 특수 라운드 또는 특수 게임 모드 등을 추가
-    - AI만 그림꾼, 나머지는 모두 구경꾼으로 AI가 그린 그림을 맞추기
-- 그림판에 제시어와 연관된 한글 또는 영어 단어 입력 못하는 기능 추가
-    - 한글 및 영어 단어가 인식되면 (OCR 같은거로) 패널티 먹이기 등
-
-<br/>
+# ♻️ [방해꾼은 못말려](https://github.com/boostcampwm-2024/web30-stop-troublepainter) 프로젝트 리팩토링
 
 ## **🎯 팀의 성장 목표**
 
@@ -46,10 +31,38 @@
 
 ## ✨개선 사항
 
-### 1️⃣ 테스트 코드 바탕으로 리팩토링
-unit test를 작성하고, integration, e2e test를 `docker redis`를 이용해 테스트를 진행함 **[v1.0.1](https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/releases/tag/1.0.1)**
+### 1️⃣ [v1.0.1](https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/releases/tag/1.0.1)
+- 단위 테스트를 진행하고, 테스트 용도의 도커 컨테이너를 이용해 통합 및 e2e 테스트를 진행함 
+- 단위 테스트 진행을 통해 코드 내 버그 발견
+  - 비동기 함수에 await가 누락되어있어 **`Promise<boolean>`** 타입이 반환됨에 따라 if 조건문에서 에러 처리가 되지 않는 문제 해결
+- 통합 및 e2e 테스트 진행을 통해 에러 처리 로직 변경
+  - 기존 코드는 **`@UseFilters()`** 를 사용해 에러 처리를 하려는 의도로 작성되었으나, NestJS에서는 **`@SubscribeMessage()`** 데코레이터가 적용된 메서드에만 Filters가 동작한다는 것을 파악
+  - Filters 동작을 직접 수행할 수 있도록 변경
 
-### 2️⃣
+### 2️⃣ [v1.1.0](https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/releases/tag/1.1.0)
+- Shared Worker를 적용해 브라우저 내의 여러 탭에서 소켓 연결 관리
+- Playwright를 이용한 성능 테스트 진행
+  - 성능 최적화를 위해 마우스 무브 이벤트에 16ms 쓰로틀링 적용
+  - 토스트 메시지에 3초 쓰로틀링 적용 및 useCallback 의존성 배열 수정 등 리액트 리렌더링 횟수 줄이기를 통해 **성능을 20%부터 최대 92%까지 향상**
+- Redis List 삽입 방식 변경으로 **연산 횟수 약 50% 감소**
+
+### 3️⃣ [v1.2.0](https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/releases/tag/1.2.0)
+- Clova OCR로 인식된 글자의 바운더리 영역 내에 점이 존재하는지 확인
+- Playwright를 이용해 일관된 테스트 환경 구축
+- Shared Worker 적용 이후 발생한 오류 해결
+  - **`useDrawingSocket`** 에서 **`gameSocket`** 관련된 코드를 삭제해 정상적으로 다른 사람의 그림이 보이도록 수정
+- 서버에서 각 플레이어에 대한 가상 캔버스 생성 및 그림 그리기
+  - 해당 이미지를 바탕으로 Clova OCR 동작
+
+### 4️⃣ [v1.3.0](https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/releases/tag/1.3.0)
+- **`pureimage`** 라이브러리를 **`node-canvas`** 로 교체해 **렌더링 속도 향상**
+- Clova Studio 적용
+  - Clova OCR로 인식된 글자가 제시어와 연관되어있는지 판단 후, 연관되어있다면 패널티 적용
+- Docker 이미지 최적화
+  - 멀티 스테이지 빌드 구현 및 불필요한 의존성을 제거해 이미지 크기 **47.2%** 감소
+- HTTP/2 및 HTTP/3 지원 활성화
+
+### 5️⃣ 
 
 <br/>
 
