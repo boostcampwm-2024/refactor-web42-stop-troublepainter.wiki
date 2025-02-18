@@ -16,6 +16,7 @@
     <li><a href="https://j-i-n.notion.site/shared-worker-a649ecb8731c463fb34e86fce4828821">[FE] Shared Worker 학습</li>
     <li><a href="https://j-i-n.notion.site/shared-worker-Chat-socket-362667f6a4db4474878eb1aa583fc15f">[FE] Shared Worker 적용(Chat Socket)</li>
     <li><a href="https://j-i-n.notion.site/shared-worker-Game-socket-820734f2d2f743f5a5a45226fb7c6106?pvs=4">[FE] Shared Worker 적용(Game Socket)</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/%5BBE%5D-Clova-OCR%EB%A1%9C-%EC%BA%94%EB%B2%84%EC%8A%A4-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B2%80%EC%82%AC%ED%95%98%EA%B8%B0">[BE] Clova OCR로 캔버스 이미지 검사하기</li>
   </ul>
 
 <h1>📕 회의록</h1>
