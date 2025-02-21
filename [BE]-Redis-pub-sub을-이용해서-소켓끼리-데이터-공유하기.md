@@ -40,7 +40,7 @@ const createSocket = <T extends SocketType>(namespace: SocketNamespace, auth?: S
 
 현재 프로젝트에서는 위 코드로 소켓을 생성 중이다. GAME 소켓은 auth 없이 생성되며, DRAWING과 CHAT 소켓은 auth 옵션을 전달하여 생성하고 있다.
 
-- [[socket.io 문서](https://socket.io/docs/v4/namespaces/)](https://socket.io/docs/v4/namespaces/)에 따르면 동일한 URL과 옵션을 사용하면 하나의 WebSocket 연결이 생성된다고 나와있다.
+- [socket.io 문서](https://socket.io/docs/v4/namespaces/)에 따르면 동일한 URL과 옵션을 사용하면 하나의 WebSocket 연결이 생성된다고 나와있다.
     - auth 옵션이 같으면 DRAWING과 CHAT 소켓은 서로 같은 WebSocket 연결을 유지하므로 namespace 간 공유가 가능하고(multiplexing), GAME 소켓은 다른 WebSocket 연결을 생성한다.
 
 ⇒ 따라서 DRAWING 소켓과 GAME 소켓 간 데이터 전달을 하려면 namespace 간 공유가 아닌 다른 방법을 사용했어야 했다.
