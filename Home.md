@@ -62,7 +62,14 @@
   - 멀티 스테이지 빌드 구현 및 불필요한 의존성을 제거해 이미지 크기 **47.2%** 감소
 - HTTP/2 및 HTTP/3 지원 활성화
 
-### 5️⃣ 
+### 5️⃣ [v1.4.0](https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/releases/tag/1.4.0)
+- OCR 인식률 향상
+  - 이미지 상하좌우에 여백을 추가해 큰 글자 인식률 향상
+  - 가상 캔버스에서 선 두께를 조정해 굵고 작은 글자도 OCR을 인식할 수 있게 변경
+- OCR 비용 절감
+  - 이미지 스프라이트 기법을 도입해 라운드당 OCR 요청횟수를 **1/4** 로 감소
+- OCR 성능 향상
+  - API 요청 방식을 multipart/form-data로 변경해 이미지 크기 약 **33%** 감소
 
 <br/>
 
