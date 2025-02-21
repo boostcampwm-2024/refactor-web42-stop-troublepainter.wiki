@@ -39,6 +39,14 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.16.">2025.01.16.</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.21.">2025.01.21.</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.01.22.">2025.01.22.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.04.">2025.02.04.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.05.">2025.02.05.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.06.">2025.02.06.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.11.">2025.02.11.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.12.">2025.02.12.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.13.">2025.02.13.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.18.">2025.02.18.</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web42-stop-troublepainter/wiki/2025.02.20.">2025.02.20.</li>
   </ul>
 
 <h1>🧑🏻‍🤝‍🧑🏻 그룹 회고</h1>
